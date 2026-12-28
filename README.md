@@ -37,13 +37,13 @@ Unlike generic molecular editors that assume a single workspace, AnchorMol opens
 <!-- and top toolbar clearly visible. Save as:                              -->
 <!--   docs/images/01_dual_viewport_overview.png                            -->
 <!-- ====================================================================== -->
-<!--
+
 <p align="center">
   <img src="docs/images/01_dual_viewport_overview.png" alt="AnchorMol Dual-Viewport Interface" width="900"/>
   <br/>
   <em>Figure 1. AnchorMol dual-viewport interface showing independent host (left) and ligand (right) workspaces.</em>
 </p>
--->
+
 
 ---
 
@@ -103,7 +103,7 @@ Unlike generic molecular editors that assume a single workspace, AnchorMol opens
 
 ## Visual Tour & Geometry Guides
 
-> **Note for Release Assets:** Add the suggested screenshots below to `docs/images/` and uncomment the corresponding `<img>` blocks to showcase each visual feature directly on the repository page.
+<!-- **Note for Release Assets:** Add the suggested screenshots below to `docs/images/` and uncomment the corresponding `<img>` blocks to showcase each visual feature directly on the repository page. -->
 
 ### Anchor Alignment Arrow & Rotation Guide
 When selecting a row (or with `Show All Active` enabled), AnchorMol draws:
