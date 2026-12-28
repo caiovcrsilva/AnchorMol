@@ -392,7 +392,7 @@ python -m unittest discover -s tests -v
 
 ---
 
-## Citation
+<!-- ## Citation
 
 If you use **AnchorMol** in your research, please cite it using the metadata in [`CITATION.cff`](CITATION.cff) (or via GitHub's **"Cite this repository"** button):
 
@@ -405,7 +405,7 @@ If you use **AnchorMol** in your research, please cite it using the metadata in 
   license = {GPL-3.0-or-later}
 }
 ```
-
+-->
 ---
 
 ## License
