@@ -8,11 +8,10 @@ license: GPL-3.0-or-later
 authors:
   - family-names: "da Silva"
     given-names: "Caio Vinicius C. R."
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
-    # affiliation: "Your University / Research Institute"
-# repository-code: "https://github.com/<your-username>/AnchorMol"
-# url: "https://github.com/<your-username>/AnchorMol"
-# doi: "10.5281/zenodo.XXXXXXX"
+    orcid: "https://orcid.org/0000-0001-7331-5554"
+    affiliation: "Federal University of São Carlos"
+repository-code: "https://github.com/caiovcrsilva/AnchorMol"
+url: "https://github.com/caiovcrsilva/AnchorMol"
 abstract: >-
   AnchorMol is a cross-platform 3D computational chemistry desktop application
   and headless command-line tool for symmetric, anchor-based functionalization of
