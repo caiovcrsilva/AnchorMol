@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/anchormol_icon.png" alt="AnchorMol Logo" width="128"/>
+  <img src="assets/anchormol_icon.png" alt="AnchorMol Logo" width="100"/>
 </p>
 
 <h1 align="center">AnchorMol — Geometric Anchor Molecular Builder</h1>
