@@ -225,9 +225,9 @@ Relieve severe inter-ligand steric overlaps after high-coverage functionalizatio
 ## Installation & Launching
 
 ### Windows (Standalone Executable / Installer)
-1. Download the latest Windows release (`AnchorMol.exe` or `AnchorMol-Setup-1.0.0.exe`) from the [**Releases**](../../releases) page.
-2. **Option A (Installer):** Run `AnchorMol-Setup-1.0.0.exe` to automatically install AnchorMol with Start Menu shortcut, Windows Search integration, `.xyz`/`.pdb`/`.mol`/`.mol2` *"Open with"* registration, and optional `PATH` CLI integration.
-3. **Option B (Portable `.exe`):** Double-click `AnchorMol.exe` directly—no Python installation required.
+1. Download the latest Windows release (`AnchorMol.exe`) from the [**Releases**](../../releases) page.
+<!--2. **Option A (Installer):** Run `AnchorMol-Setup-1.0.0.exe` to automatically install AnchorMol with Start Menu shortcut, Windows Search integration, `.xyz`/`.pdb`/`.mol`/`.mol2` *"Open with"* registration, and optional `PATH` CLI integration. -->
+3. Double-click `AnchorMol.exe` directly—no Python installation required.
    - To open files via Windows Explorer, right-click any `.xyz` file → **Open with** → select `AnchorMol.exe`.
 
 ### Linux (Standalone Binary & EGL Note)
@@ -374,7 +374,7 @@ Open **`Edit → Preferences`** to customize every visual and interactive aspect
 
 Preferences are automatically saved to:
 - **Windows:** `%APPDATA%\.anchormol\preferences.json`
-- **Linux / macOS:** `~/.anchormol/preferences.json`
+- **Linux:** `~/.anchormol/preferences.json`
 
 ---
 
