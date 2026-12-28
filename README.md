@@ -88,7 +88,7 @@ Unlike generic molecular editors that assume a single workspace, AnchorMol opens
 - **Pre-Assembly Ghost Preview**: Clicking an unmounted `Inter-Dihedrals` row renders a live, unpickable preview of the ligand anchored at that site with pink/light-blue dihedral planes; typing or adjusting the dihedral angle rotates the ghost ligand in real time before assembly.
 - **Post-Assembly Live Editing**: Once mounted, atom index cells lock to real assembled indices while the dihedral angle remains live-editable and synchronized bidirectionally with the Geometry Builder dock.
 
-### 4. GaussView-Style Dockable Geometry Builder & Connectivity Editor
+### 4. Dockable Geometry Builder & Connectivity Editor
 - **Measure & Edit Bonds, Angles, and Dihedrals**: Interactive tables with toggleable 3D overlays (aligned bond labels, green filled angle arcs, dual pink & light-blue dihedral planes + central hinge + arc) supporting atoms, centroids, and clickable purple centroid/normal spheres.
 - **Smart Group Movement**: Choose `Fix Start`, `Fix End`, or `Free Both` and `Move/Rotate Atom` vs. `Move/Rotate Group`—automatically using graph traversal for acyclic bonds and perpendicular-plane partitioning for cyclic rings, while isolating mounted ligands from modifying the host structure.
 - **Interactive Bond & Atom Editing**: Explicitly **Add Bond** / **Remove Bond** (updating the connectivity graph immediately) and **Delete Atoms** (`Delete` key in viewport) with automatic index remapping across tables, dihedrals, ghost lists, and full Undo/Redo.
