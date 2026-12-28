@@ -39,7 +39,7 @@ Unlike generic molecular editors that assume a single workspace, AnchorMol opens
 <!-- ====================================================================== -->
 
 <p align="center">
-  <img src="docs/images/01_dual_viewport_overview.png" alt="AnchorMol Dual-Viewport Interface" width="900"/>
+  <img src="docs/images/01_dual_viewport_overview.png" alt="AnchorMol Dual-Viewport Interface" width="500"/>
   <br/>
   <em>Figure 1. AnchorMol dual-viewport interface showing independent host (left) and ligand (right) workspaces.</em>
 </p>
@@ -119,13 +119,12 @@ When selecting a row (or with `Show All Active` enabled), AnchorMol draws:
 <!-- line to Lateral are all clearly visible). Save as:                     -->
 <!--   docs/images/02_anchor_arrow_rotation_guide.png                       -->
 <!-- ====================================================================== -->
-<!--
+
 <p align="center">
-  <img src="docs/images/02_anchor_arrow_rotation_guide.png" alt="Anchor Arrow and Rotation Guide" width="760"/>
+  <img src="docs/images/02_anchor_arrow_rotation_guide.png" alt="Anchor Arrow and Rotation Guide" width="500"/>
   <br/>
   <em>Figure 2. 3D geometric anchor guide showing the Opposite &rarr; Target + Distance arrow, perpendicular lateral reference, and rotation arc.</em>
 </p>
--->
 
 ### Plane-Normal Anchors (`N+` / `N-`)
 While holding `Ctrl` on a $\ge 3$-atom centroid, clicking the toolbar **Plane Normal (`⊥`)** button offsets the anchor point by $\pm 1.0\text{ \AA}$ along the SVD plane normal and displays an **orange polygonal plane**, a **3D normal arrow**, and a **right-angle symbol (`∟`)**. Clicking `⊥` again flips seamlessly between `N+` and `N-`.
@@ -139,13 +138,12 @@ While holding `Ctrl` on a $\ge 3$-atom centroid, clicking the toolbar **Plane No
 <!-- Save as:                                                               -->
 <!--   docs/images/03_plane_normal_guide.png                                -->
 <!-- ====================================================================== -->
-<!--
+
 <p align="center">
-  <img src="docs/images/03_plane_normal_guide.png" alt="SVD Plane Normal Guide" width="760"/>
+  <img src="docs/images/03_plane_normal_guide.png" alt="SVD Plane Normal Guide" width="500"/>
   <br/>
   <em>Figure 3. Interactive SVD plane-normal definition (<code>N+</code>/<code>N-</code>) showing the bounded polygonal plane, normal arrow, and right-angle symbol.</em>
 </p>
--->
 
 ### Ghost Atoms (`G`) for Dense Nanostructures
 Drag-select outer surface layers and press `G` to convert them into translucent, click-through **ghost atoms** so inner atoms can be selected cleanly as `Opposite` references without occlusion.
@@ -177,13 +175,13 @@ Selecting an unmounted row in the **Inter-Dihedrals** tab previews the incoming 
 <!-- dihedral arc, and angle readout label. Save as:                        -->
 <!--   docs/images/05_inter_dihedrals_ghost_preview.png                     -->
 <!-- ====================================================================== -->
-<!--
+
 <p align="center">
-  <img src="docs/images/05_inter_dihedrals_ghost_preview.png" alt="Inter-Dihedrals Ghost Preview" width="820"/>
+  <img src="docs/images/05_inter_dihedrals_ghost_preview.png" alt="Inter-Dihedrals Ghost Preview" width="500"/>
   <br/>
   <em>Figure 5. Live ghost ligand preview and dual-plane dihedral visualization prior to assembly.</em>
 </p>
--->
+
 
 ### Steric Clash Optimizer & Geometry Builder
 Relieve severe inter-ligand steric overlaps after high-coverage functionalization while preserving host coordinates, anchor distances, and (optionally) interstructural dihedrals.
