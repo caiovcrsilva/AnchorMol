@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "AnchorMol: Geometric Anchor Molecular Builder"
+message: "If you use AnchorMol in your research, please cite it using the metadata from this file."
+type: software
+version: "1.0.0"
+date-released: "2026-12-27"
+license: GPL-3.0-or-later
+authors:
+  - family-names: "da Silva"
+    given-names: "Caio Vinicius C. R."
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    # affiliation: "Your University / Research Institute"
+# repository-code: "https://github.com/<your-username>/AnchorMol"
+# url: "https://github.com/<your-username>/AnchorMol"
+# doi: "10.5281/zenodo.XXXXXXX"
+abstract: >-
+  AnchorMol is a cross-platform 3D computational chemistry desktop application
+  and headless command-line tool for symmetric, anchor-based functionalization of
+  molecules, nanoparticles, nanotubes, and surfaces. It combines GPU ID-buffer
+  picking, layer-by-layer ghost-atom peeling, N-point centroids and SVD plane
+  normals (N+/N-), chirality-preserving alignment, interactive interstructural
+  dihedral control with live ghost preview, a GaussView-style geometry builder,
+  and an analytical-gradient steric clash optimizer.
+keywords:
+  - computational chemistry
+  - molecular builder
+  - nanostructure functionalization
+  - nanoparticle ligands
+  - dihedral control
+  - steric clash optimization
+  - OpenGL
+  - Python
