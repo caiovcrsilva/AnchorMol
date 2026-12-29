@@ -142,5 +142,5 @@ Export each prepared adsorption configuration via **`File → Save Assembled Str
 <p align="center">
   <a href="../01_AuNP_MUA_Functionalization/README.md">&larr; Tutorial 1: Gold Nanoparticle</a> &nbsp;|&nbsp;
   <a href="../README.md">Tutorial Index</a> &nbsp;|&nbsp;
-  <a href="../03_Molecule_Coupling_and_Builder/README.md"><strong>Next: Tutorial 3 — Molecule Coupling & Geometry Builder &rarr;</strong></a>
+  <a href="../03_Disulfide_Bridge_L-Cystine/README.md"><strong>Next: Tutorial 3 — Covalent Molecule–Molecule Coupling&rarr;</strong></a>
 </p>
