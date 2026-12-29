@@ -143,7 +143,7 @@ Now that all anchor sites are mounted, restore the ghosted gold surface atoms ba
 2. All previously ghosted Au atoms immediately return to full opacity, showing the complete functionalized $\text{Au}_{201}$–MUA nanoparticle!
 
 <p align="center">
-  <img src="../../docs/gifs/T.02.4.Restor_Atoms.gif" alt="Restoring Ghost Atoms to Original Representation" width="820"/>
+  <img src="../../docs/gifs/T.01.5.Restore_Atoms.gif" alt="Restoring Ghost Atoms to Original Representation" width="820"/>
   <br/>
   <em>Step 6: Restoring all ghosted Au atoms back to their original opaque representation.</em>
 </p>
