@@ -138,5 +138,7 @@ The same export-and-reload workflow lets you build **Janus nanoparticles** or **
 <p align="center">
   <a href="../02_BNNT_SVD_Plane_Normals/README.md">&larr; Tutorial 2: Curved Nanotube Adsorption</a> &nbsp;|&nbsp;
   <a href="../README.md">Tutorial Index</a> &nbsp;|&nbsp;
+<!--  
   <a href="../04_Headless_CLI_Batch_Workflows/README.md"><strong>Next: Tutorial 4 — Headless CLI & Batch Automation &rarr;</strong></a>
+  -->
 </p>
