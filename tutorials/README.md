@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../anchormol/assets/anchormol_icon.png" alt="AnchorMol Logo" width="96"/>
+  <img src="../assets/anchormol_icon.png" alt="AnchorMol Logo" width="96"/>
 </p>
 
 <h1 align="center">AnchorMol Tutorials</h1>
