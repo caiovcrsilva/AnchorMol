@@ -3,7 +3,7 @@
 **Level:** Beginner → Intermediate &nbsp;|&nbsp; **Estimated Time:** 15–20 minutes  
 **Files in this folder:**
 - [`AuNP.xyz`](AuNP.xyz) — 201-atom truncated-octahedral gold nanoparticle ($\text{Au}_{201}$)
-- [`MUA.xyz`](MUA.xyz) — 35-atom 11-mercaptoundecanoic acid ligand ($\text{S-(CH}_2\text{)}_{10}\text{-COOH}$)
+- [`MUA.xyz`](MUA.xyz) — 35-atom 11-mercaptoundecanoic acid ligand ($\mathrm{S\text{-}(CH_2)_{10}\text{-}COOH}$)
 - [`input_host_AuNP.dat`](input_host_AuNP.dat) — Verified 6-site symmetric 3-fold hollow anchor deck
 - [`input_ligand_MUA.dat`](input_ligand_MUA.dat) — Verified MUA sulfur anchor definition
 - [`input_dihedrals_AuNP_MUA.dat`](input_dihedrals_AuNP_MUA.dat) — Verified 6-row interstructural dihedral deck
