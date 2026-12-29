@@ -9,7 +9,7 @@
 - [`input_dihedrals_AuNP_MUA.dat`](input_dihedrals_AuNP_MUA.dat) — Verified 6-row interstructural dihedral deck
 
 <p align="center">
-  <img src="../../docs/images/T.01.NP+MUA.gif" alt="AuNP + MUA Final Result Overview" width="840"/>
+  <img src="../../docs/images/T.01.NP+MUA.png" alt="AuNP + MUA Final Result Overview" width="760"/>
   <br/>
   <em>Overview of the final symmetrically functionalized Au<sub>201</sub>–MUA nanoparticle built in this tutorial.</em>
 </p>
